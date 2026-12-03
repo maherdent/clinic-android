@@ -28,7 +28,7 @@ chaquopy {
         pip {
             install('reportlab==5.1.0')
             install('arabic-reshaper==3.0.0')
-            install(install("python-bidi==0.4.2"))
+            install("python-bidi==0.4.2")
         }
     }
 }
